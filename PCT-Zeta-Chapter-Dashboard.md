@@ -1,10 +1,13 @@
-Welcome to the Dashboard wiki!
+# Welcome to the Dashboard wiki!
 
 
-# Description of the project
+## Description of the project
 
 
-## Setup Instructions
+### Setup Instructions
 
+Step 1: shove finger up butthole
 
-## Known bugs
+### Issues
+-It wont load
+One solution: install node and setup your path variable properly
