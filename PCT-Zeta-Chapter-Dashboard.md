@@ -14,4 +14,4 @@ One solution: install node and setup your path variable properly
 
 
 ### Editing the wikipages
-Cheatsheet to markdown [here] (https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
+Cheatsheet to markdown [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
