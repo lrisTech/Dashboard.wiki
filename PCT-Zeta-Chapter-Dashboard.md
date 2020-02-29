@@ -11,3 +11,7 @@ Step 1: shove finger up butthole
 ## Issues
 -It wont load <br>
 One solution: install node and setup your path variable properly
+
+
+### Editing the wikipages
+<p>Cheatsheet to markdown [https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links](here):  </p>
